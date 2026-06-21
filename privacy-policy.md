@@ -7,6 +7,8 @@ Effective date: June 9, 2026 · Last updated: June 21, 2026
 
 This Privacy Policy is the same policy shown inside the Gym Planner app.
 
+See also: [Account & Data Deletion](account-deletion.md) — how to request deletion of your account and associated data.
+
 ## 1. Who we are
 
 Gym Planner is a fitness and workout-planning application. For privacy questions or data requests, contact us at gymplannerhq@gmail.com.
@@ -101,7 +103,7 @@ Depending on your location, you may have rights to access, correct, delete, rest
 
 ## 15. Account and data deletion
 
-If you create an account, you will be able to request deletion of your account and associated data. You may also contact us at gymplannerhq@gmail.com. Deleting the app from your device may not delete cloud-synced data or purchase records. Some records may be retained where required by law, fraud prevention, security, accounting, tax, or platform rules.
+You can request deletion of your account and associated data at any time. For full step-by-step instructions, what is deleted, what may be retained, and processing times, see our dedicated [Account & Data Deletion](account-deletion.md) page. You may also contact us directly at gymplannerhq@gmail.com. Deleting the app from your device may not delete cloud-synced data or purchase records. Some records may be retained where required by law, fraud prevention, security, accounting, tax, or platform rules.
 
 
 ## 16. Children

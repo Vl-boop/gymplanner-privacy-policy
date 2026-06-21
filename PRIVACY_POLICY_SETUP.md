@@ -1,26 +1,32 @@
 # Gym Planner — Privacy Policy Hosting & Maintenance
 
-This repository hosts the public **Privacy Policy** for the **Gym Planner** Android
-app (`com.gymplannerhq.app`), developer **Gym Planner HQ**. It is served via GitHub
-Pages so the URL can be used in the Google Play Console.
+This repository hosts the public **Privacy Policy** and **Account & Data Deletion**
+pages for the **Gym Planner** Android app (`com.gymplannerhq.app`), developer
+**Gym Planner HQ**. They are served via GitHub Pages so the URLs can be used in the
+Google Play Console.
 
 ## Links
 
 - **Repository:** https://github.com/Vl-boop/gymplanner-privacy-policy
 - **Live Privacy Policy (GitHub Pages):** https://vl-boop.github.io/gymplanner-privacy-policy/
+- **Live Account & Data Deletion (GitHub Pages):** https://vl-boop.github.io/gymplanner-privacy-policy/account-deletion.html
 - **Contact:** gymplannerhq@gmail.com
 
-Paste the **GitHub Pages** URL above into:
-**Google Play Console → Policy → App content → Privacy policy**.
+Paste the URLs above into Google Play Console:
+- Privacy Policy URL → **Policy → App content → Privacy policy**
+- Account deletion URL ("URL strony z informacjami o usunięciu konta") →
+  **Policy → App content → Data deletion / Data safety**
 
 ## Files
 
 | File | Purpose |
 |------|---------|
 | `index.html` | The styled, mobile-friendly Privacy Policy page served by GitHub Pages. |
-| `privacy-policy.md` | The same policy in Markdown (readable on GitHub / for diffs). |
+| `account-deletion.html` | The Account & Data Deletion instructions page served by GitHub Pages. |
+| `privacy-policy.md` | The Privacy Policy in Markdown (readable on GitHub / for diffs). |
+| `account-deletion.md` | The Account & Data Deletion page in Markdown. |
 | `PRIVACY_POLICY_SETUP.md` | This document. |
-| `README.md` | Short pointer to the live URL. |
+| `README.md` | Short pointer to the live URLs. |
 
 The policy text is kept **identical to the copy shown inside the app**
 (`legalPrivacySheetBody` in the Flutter app's `lib/l10n/app_en.arb`), with two
